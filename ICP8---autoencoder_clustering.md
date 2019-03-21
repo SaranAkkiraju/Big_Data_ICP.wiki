@@ -12,4 +12,4 @@
 
 ![OP1](https://github.com/SaranAkkiraju/Big_Data_ICP/blob/master/ICP8/Documentation/IC8_Output1.PNG)
 
-![OP2](https://github.com/SaranAkkiraju/Big_Data_ICP/blob/master/ICP8/Documentation/IC8_Output2.PNG)
+![OP2](https://github.com/SaranAkkiraju/Big_Data_ICP/blob/master/ICP8/Documentation/ICP8_Output2.PNG)
