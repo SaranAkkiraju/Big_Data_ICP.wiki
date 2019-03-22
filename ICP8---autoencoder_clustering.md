@@ -3,6 +3,7 @@
 * Increase the number of 20 News group dataset categories to 5 
 * Perform dimensionality reduction using Deep Autoencoders
 * Finally Apply K-means clustering and visualize the groups
+* Try experimenting with different hyper-parameters
 
 ![ICP8_1](https://github.com/SaranAkkiraju/Big_Data_ICP/blob/master/ICP8/Documentation/ICP8_1.PNG)
 
