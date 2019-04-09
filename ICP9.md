@@ -5,7 +5,7 @@
 1. Plot the reconstruction loss using matplotlib
 1. Visualize the 2d latent space using matplotlib
 
-##** Change the network structure**
+## ** Change the network structure**
 
 ## **Try experimenting with different hyper-parameters**
 
